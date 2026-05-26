@@ -1,0 +1,23 @@
+package com.example.java_service_ss11_b2.service;
+
+public class Product {
+    private String id;
+    private int stockQuantity;
+
+    public Product(String id, int stockQuantity) {
+        this.id = id;
+        this.stockQuantity = stockQuantity;
+    }
+
+    public String getId() {
+        return id;
+    }
+
+    public int getStockQuantity() {
+        return stockQuantity;
+    }
+
+    public void setStockQuantity(int stockQuantity) {
+        this.stockQuantity = stockQuantity;
+    }
+}
